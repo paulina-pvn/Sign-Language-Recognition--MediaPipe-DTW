@@ -4,7 +4,7 @@ from models.sign_model import SignModel
 
 
 def _dtw_distance(sequence_a, sequence_b):
-    """Exact DTW using linear memory and Euclidean frame-to-frame distance."""
+    """Return a length-normalized DTW cost using linear memory."""
     if len(sequence_a) == 0 or len(sequence_b) == 0:
         return np.inf
 
@@ -16,7 +16,9 @@ def _dtw_distance(sequence_a, sequence_b):
             cost = np.linalg.norm(np.asarray(frame_a) - np.asarray(frame_b))
             current[j] = cost + min(current[j - 1], previous[j], previous[j - 1])
         previous = current
-    return float(previous[-1])
+    # Raw DTW cost grows with sequence length, even when two videos show the
+    # same movement at different speeds. Normalize by the longer sequence.
+    return float(previous[-1] / max(len(sequence_a), len(sequence_b)))
 
 
 def dtw_distances(recorded_sign: SignModel, reference_signs: pd.DataFrame):
@@ -55,3 +57,18 @@ def dtw_distances(recorded_sign: SignModel, reference_signs: pd.DataFrame):
             distance = np.inf
         reference_signs.at[idx, "distance"] = distance
     return reference_signs.sort_values(by=["distance"])
+
+
+def rank_sign_classes(reference_signs: pd.DataFrame, references_per_class=2):
+    """Rank labels using their closest reference clips, independent of class size."""
+    if reference_signs.empty or references_per_class <= 0:
+        return []
+
+    distances = pd.to_numeric(reference_signs["distance"], errors="coerce")
+    finite = reference_signs.loc[np.isfinite(distances)].copy()
+    finite["distance"] = distances.loc[finite.index]
+    scores = []
+    for label, group in finite.groupby("name", sort=False):
+        closest = group["distance"].nsmallest(references_per_class)
+        scores.append((str(label), float(closest.mean())))
+    return sorted(scores, key=lambda item: item[1])

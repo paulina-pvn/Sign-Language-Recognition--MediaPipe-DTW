@@ -88,7 +88,9 @@ python main.py
 
 ## How recognition works
 
-MediaPipe finds up to two hands in each frame. The project turns each hand into a set of angles between hand connections, which makes the features less sensitive to hand size and orientation. DTW compares those angle sequences over time, allowing the same sign to take a little more or less time. The app ranks reference videos by distance and votes among the five closest clips. It returns a label when at least 40% of those votes agree (normally two of five); otherwise it shows “Signe inconnu.” These starting settings should be tuned against separate test recordings as more references are added.
+MediaPipe finds up to two hands in each frame. The project turns each hand into a set of angles between hand connections, which makes the features less sensitive to hand size and orientation. DTW compares those angle sequences over time, allowing the same sign to take a little more or less time. The DTW cost is normalized by sequence length, then each sign is scored using its closest one or two reference clips. This prevents signs with more videos from winning just because they contribute more clips, and allows a sign with one reference to be considered. If no reference has a compatible detected-hand configuration, the result is “Signe inconnu.”
+
+This remains a hand-only recognizer: it does not compare where the hands are relative to the face or body, or use facial expressions. Signs distinguished mainly by location or non-manual features can therefore be confused. Results should be evaluated on separate attempts, not just on the reference clips.
 
 To teach the app a new sign, add one or more reference videos using the folder and filename pattern above. The **r** key records an example to recognize; it does not add a reference sign.
 

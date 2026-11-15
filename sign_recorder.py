@@ -1,8 +1,7 @@
 import pandas as pd
 import numpy as np
-from collections import Counter
 
-from utils.dtw import dtw_distances
+from utils.dtw import dtw_distances, rank_sign_classes
 from models.sign_model import SignModel
 from utils.landmark_utils import extract_landmarks
 
@@ -68,28 +67,9 @@ class SignRecorder(object):
         self.recorded_results = []
         self.is_recording = False
 
-    def _get_sign_predicted(self, batch_size=1, threshold=0.2):
+    def _get_sign_predicted(self):
         """
-        Vote among the closest reference videos and return a sign only when its
-        share of the vote reaches the threshold.
-
-        :param batch_size: Number of closest reference videos to include in the vote.
-        :param threshold: Minimum share of votes required to return a sign label.
-        :return: The name of the predicted sign
+        Predict by averaging up to the two closest references per label.
         """
-        if batch_size <= 0 or self.reference_signs.empty:
-            return "Signe inconnu"
-
-        # There may be fewer reference videos than the requested batch size.
-        effective_batch_size = min(batch_size, len(self.reference_signs))
-
-        # Get the names attached to the closest reference videos.
-        sign_names = self.reference_signs.iloc[:effective_batch_size]["name"].values
-
-        # Count the occurrences of each sign and sort them by descending order
-        sign_counter = Counter(sign_names).most_common()
-
-        predicted_sign, count = sign_counter[0]
-        if count / effective_batch_size < threshold:
-            return "Signe inconnu"
-        return predicted_sign
+        ranked_signs = rank_sign_classes(self.reference_signs)
+        return ranked_signs[0][0] if ranked_signs else "Signe inconnu"

@@ -78,4 +78,7 @@ class HandModel(object):
             return 0
         dot_product = np.dot(u, v)
         norm = np.linalg.norm(u) * np.linalg.norm(v)
-        return np.arccos(dot_product / norm)
+        if norm < 1e-8:
+            return 0.0
+        cosine = np.clip(dot_product / norm, -1.0, 1.0)
+        return float(np.arccos(cosine))
