@@ -1,0 +1,116 @@
+video,true_label,prediction,correct,top_k_correct,top_matches
+Bonjour/Bonjour-video1,Bonjour,Bonjour,True,True,Bonjour | merci | soleil
+Bonjour/anna-1,Bonjour,Bonjour,True,True,Bonjour | je veux | quoi
+Bonjour/anna-2,Bonjour,Bonjour,True,True,Bonjour | quoi | je veux
+Bonjour/desktop-Bonjour,Bonjour,Bonjour,True,True,Bonjour | merci | soleil
+Bonjour/hf-elix-2ae1500b,Bonjour,Bonjour,True,True,Bonjour | je veux | quoi
+Bonjour/hf-jauvert-02a07a0a,Bonjour,s'il vous plait,False,False,s'il vous plait | merci | où
+Bonjour/user-bonjour,Bonjour,s'il vous plait,False,False,s'il vous plait | merci | je veux
+ami·e/hf-jauvert-a7088be2,ami·e,manger,False,True,manger | ami·e | de rien
+ami·e/pisourd,ami·e,où,False,False,où | de rien | manger
+ami·e/user-ami,ami·e,manger,False,True,manger | famille | ami·e
+au revoir/anna-1,au revoir,s'il vous plait,False,False,s'il vous plait | Bonjour | quoi
+au revoir/anna-2,au revoir,merci,False,False,merci | oui | boire
+au revoir/hf-jauvert-49af791d,au revoir,s'il vous plait,False,False,s'il vous plait | Bonjour | je veux
+au revoir/new-01,au revoir,je ne sais pas,False,False,je ne sais pas | soleil | boire
+au revoir/pisourd,au revoir,merci,False,False,merci | Bonjour | soleil
+au revoir/user-au-revoir,au revoir,s'il vous plait,False,False,s'il vous plait | Bonjour | je veux
+boire/anna-1,boire,je ne sais pas,False,True,je ne sais pas | boire | soleil
+boire/anna-2,boire,désolé,False,False,désolé | de rien | pas compris
+boire/hf-jauvert-db956cf9,boire,s'il vous plait,False,False,s'il vous plait | au revoir | je veux
+boire/pisourd,boire,boire,True,True,boire | de rien | désolé
+boire/user-boire,boire,je veux,False,False,je veux | Bonjour | s'il vous plait
+comment/anna-1,comment,comment,True,True,comment | quoi | famille
+comment/anna-2,comment,comment,True,True,comment | quoi | famille
+comment/hf-jauvert-08f3f8f3,comment,Bonjour,False,False,Bonjour | merci | je veux
+comment/user-comment,comment,Bonjour,False,False,Bonjour | je veux | merci
+comprendre/anna-1,comprendre,Bonjour,False,False,Bonjour | merci | quoi
+comprendre/anna-2,comprendre,s'il vous plait,False,False,s'il vous plait | au revoir | non
+comprendre/hf-jauvert-a41abdaf,comprendre,manger,False,False,manger | Bonjour | je veux
+comprendre/new-02,comprendre,soleil,False,True,soleil | merci | comprendre
+comprendre/new-03,comprendre,Signe inconnu,False,False,
+comprendre/new-04,comprendre,non,False,True,non | comprendre | quoi
+comprendre/user-comprendre,comprendre,pas compris,False,True,pas compris | eau | comprendre
+de rien/anna-1,de rien,boire,False,False,boire | pas compris | désolé
+de rien/anna-2,de rien,ami·e,False,False,ami·e | manger | ça va
+de rien/hf-jauvert-cb4b286a,de rien,s'il vous plait,False,False,s'il vous plait | non | au revoir
+de rien/new-05,de rien,je ne sais pas,False,False,je ne sais pas | boire | désolé
+de rien/user-de-rien,de rien,ami·e,False,False,ami·e | je veux | manger
+désolé/anna-1,désolé,désolé,True,True,désolé | boire | de rien
+désolé/anna-2,désolé,désolé,True,True,désolé | boire | de rien
+désolé/user-desole-1,désolé,de rien,False,True,de rien | boire | désolé
+désolé/user-desole-2,désolé,désolé,True,True,désolé | boire | de rien
+eau/anna-1,eau,manger,False,False,manger | oui | Bonjour
+eau/anna-2,eau,quand,False,True,quand | eau | manger
+eau/hf-jauvert-9513cc7c,eau,non,False,False,non | s'il vous plait | je veux
+eau/new-06,eau,eau,True,True,eau | non | pas compris
+eau/new-07,eau,eau,True,True,eau | pas compris | non
+eau/new-08,eau,non,False,True,non | pas compris | eau
+eau/new-09,eau,quand,False,True,quand | non | eau
+eau/pisourd,eau,quand,False,True,quand | non | eau
+eau/user-eau,eau,eau,True,True,eau | pas compris | non
+famille/anna-1,famille,quoi,False,True,quoi | famille | comment
+famille/anna-2,famille,quoi,False,False,quoi | manger | Bonjour
+famille/hf-jauvert-54df92b0,famille,où,False,False,où | s'il vous plait | Bonjour
+famille/user-famille,famille,oui,False,False,oui | merci | Bonjour
+je ne sais pas/hf-jauvert-d45e6fd6,je ne sais pas,je veux,False,False,je veux | Bonjour | s'il vous plait
+je ne sais pas/pisourd,je ne sais pas,boire,False,False,boire | de rien | soleil
+je ne sais pas/user-je-ne-sais-pas,je ne sais pas,manger,False,True,manger | boire | je ne sais pas
+je veux/anna-1,je veux,je veux,True,True,je veux | Bonjour | manger
+je veux/anna-2,je veux,je veux,True,True,je veux | quand | quoi
+je veux/hf-jauvert-d5c6a7ff,je veux,je veux,True,True,je veux | Bonjour | merci
+je veux/pisourd,je veux,Bonjour,False,True,Bonjour | s'il vous plait | je veux
+je veux/user-je-veux,je veux,je veux,True,True,je veux | Bonjour | s'il vous plait
+manger/anna-1,manger,oui,False,False,oui | je veux | merci
+manger/anna-2,manger,manger,True,True,manger | je ne sais pas | eau
+manger/hf-jauvert-c28170dc,manger,quand,False,False,quand | non | eau
+manger/new-10,manger,merci,False,False,merci | soleil | Bonjour
+manger/new-11,manger,famille,False,False,famille | où | quoi
+manger/new-12,manger,ami·e,False,True,ami·e | manger | eau
+manger/pisourd,manger,où,False,False,où | Bonjour | je veux
+manger/user-manger,manger,Bonjour,False,True,Bonjour | manger | je veux
+merci/anna-1,merci,au revoir,False,False,au revoir | oui | boire
+merci/anna-2,merci,merci,True,True,merci | Bonjour | soleil
+merci/hf-jauvert-425f8ff5,merci,s'il vous plait,False,False,s'il vous plait | Bonjour | au revoir
+merci/pisourd,merci,merci,True,True,merci | Bonjour | soleil
+merci/user-merci,merci,Bonjour,False,True,Bonjour | s'il vous plait | merci
+non/anna-1,non,Bonjour,False,False,Bonjour | merci | je veux
+non/anna-2,non,eau,False,True,eau | quand | non
+non/hf-jauvert-b8b3836d,non,je veux,False,False,je veux | s'il vous plait | Bonjour
+non/new-13,non,eau,False,False,eau | pas compris | je ne sais pas
+non/new-14,non,eau,False,False,eau | quand | Bonjour
+non/user-non,non,eau,False,True,eau | non | quand
+oui/anna-1,oui,au revoir,False,False,au revoir | merci | boire
+oui/anna-2,oui,Bonjour,False,False,Bonjour | quoi | je veux
+oui/hf-jauvert-5752e9ac,oui,Bonjour,False,False,Bonjour | s'il vous plait | je veux
+oui/pisourd,oui,oui,True,True,oui | famille | manger
+oui/user-oui,oui,Bonjour,False,False,Bonjour | quoi | je veux
+où/anna-1,où,où,True,True,où | je veux | quoi
+où/anna-2,où,où,True,True,où | je veux | Bonjour
+où/hf-jauvert-d011d5a9,où,s'il vous plait,False,True,s'il vous plait | où | Bonjour
+où/user-ou,où,où,True,True,où | je veux | Bonjour
+pas compris/anna-1,pas compris,eau,False,False,eau | non | comprendre
+pas compris/anna-2,pas compris,boire,False,False,boire | de rien | désolé
+pas compris/hf-jauvert-9ecee8b3,pas compris,s'il vous plait,False,False,s'il vous plait | non | Bonjour
+pas compris/new-15,pas compris,manger,False,False,manger | ami·e | s'il vous plait
+quand/anna-1,quand,Bonjour,False,False,Bonjour | merci | je veux
+quand/anna-2,quand,quand,True,True,quand | eau | non
+quand/pisourd,quand,quand,True,True,quand | non | eau
+quand/user-quand,quand,quand,True,True,quand | soleil | eau
+quoi/anna-1,quoi,Bonjour,False,True,Bonjour | quoi | comment
+quoi/anna-2,quoi,Bonjour,False,True,Bonjour | quoi | comment
+quoi/new-16,quoi,quoi,True,True,quoi | Bonjour | je veux
+quoi/new-17,quoi,Bonjour,False,True,Bonjour | quoi | je veux
+quoi/user-quoi,quoi,Bonjour,False,False,Bonjour | s'il vous plait | je veux
+s'il vous plait/anna-1,s'il vous plait,s'il vous plait,True,True,s'il vous plait | Bonjour | au revoir
+s'il vous plait/anna-2,s'il vous plait,s'il vous plait,True,True,s'il vous plait | Bonjour | au revoir
+s'il vous plait/desktop-S-il-te-plait,s'il vous plait,s'il vous plait,True,True,s'il vous plait | Bonjour | merci
+s'il vous plait/hf-jauvert-ab1b4258,s'il vous plait,s'il vous plait,True,True,s'il vous plait | au revoir | Bonjour
+s'il vous plait/user-s-il-vous-plait,s'il vous plait,Bonjour,False,True,Bonjour | au revoir | s'il vous plait
+soleil/desktop-soleil,soleil,soleil,True,True,soleil | merci | au revoir
+soleil/pisourd,soleil,merci,False,True,merci | soleil | au revoir
+soleil/user-soleil,soleil,s'il vous plait,False,False,s'il vous plait | au revoir | Bonjour
+ça va/anna-1,ça va,ça va,True,True,ça va | quoi | famille
+ça va/anna-2,ça va,ça va,True,True,ça va | quoi | je veux
+ça va/desktop-ca-va,ça va,ça va,True,True,ça va | je veux | comprendre
+ça va/hf-jauvert-fb16ac94,ça va,Bonjour,False,False,Bonjour | je veux | s'il vous plait

@@ -1,0 +1,176 @@
+{
+  "evaluation": "leave-one-video-out",
+  "evaluated_clips": 115,
+  "evaluated_signs": [
+    "Bonjour",
+    "ami·e",
+    "au revoir",
+    "boire",
+    "comment",
+    "comprendre",
+    "de rien",
+    "désolé",
+    "eau",
+    "famille",
+    "je ne sais pas",
+    "je veux",
+    "manger",
+    "merci",
+    "non",
+    "oui",
+    "où",
+    "pas compris",
+    "quand",
+    "quoi",
+    "s'il vous plait",
+    "soleil",
+    "ça va"
+  ],
+  "excluded_single_clip_signs": [
+    "pardon",
+    "qui"
+  ],
+  "top1_accuracy": 0.3217391304347826,
+  "top3_accuracy": 0.5391304347826087,
+  "per_sign": [
+    {
+      "sign": "Bonjour",
+      "clips": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "sign": "ami·e",
+      "clips": 3,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "sign": "au revoir",
+      "clips": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "sign": "boire",
+      "clips": 5,
+      "correct": 1,
+      "accuracy": 0.2
+    },
+    {
+      "sign": "comment",
+      "clips": 4,
+      "correct": 2,
+      "accuracy": 0.5
+    },
+    {
+      "sign": "comprendre",
+      "clips": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "sign": "de rien",
+      "clips": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "sign": "désolé",
+      "clips": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "sign": "eau",
+      "clips": 9,
+      "correct": 3,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "sign": "famille",
+      "clips": 4,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "sign": "je ne sais pas",
+      "clips": 3,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "sign": "je veux",
+      "clips": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "sign": "manger",
+      "clips": 8,
+      "correct": 1,
+      "accuracy": 0.125
+    },
+    {
+      "sign": "merci",
+      "clips": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "sign": "non",
+      "clips": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "sign": "oui",
+      "clips": 5,
+      "correct": 1,
+      "accuracy": 0.2
+    },
+    {
+      "sign": "où",
+      "clips": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "sign": "pas compris",
+      "clips": 4,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "sign": "quand",
+      "clips": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "sign": "quoi",
+      "clips": 5,
+      "correct": 1,
+      "accuracy": 0.2
+    },
+    {
+      "sign": "s'il vous plait",
+      "clips": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "sign": "soleil",
+      "clips": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "sign": "ça va",
+      "clips": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    }
+  ],
+  "note": "Small-sample cross-validation; clips may share signer/source conditions. Do not interpret as independent-signer generalization."
+}
